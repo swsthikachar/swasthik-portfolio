@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Swasthik Achar | Software Engineer</title>
+    <meta
+      name="description"
+      content="Software Engineer portfolio showcasing scalable web architectures, Python/FastAPI/Tornado backend engineering, and mobile applications."
+    />
+    <meta property="og:title" content="Swasthik Achar | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Software Engineer portfolio showcasing scalable web architectures, Python/FastAPI/Tornado backend engineering, and mobile applications."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link href="src/styles/main.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Top Navigation Bar (Bootstrap Navbar) -->
+    <nav
+      id="mainNavbar"
+      class="navbar navbar-expand-md fixed-top portfolio-navbar"
+      aria-label="Primary Navigation"
+    >
+      <div class="container portfolio-container">
+        <!-- Zone 1: Brand Wordmark -->
+        <a
+          class="navbar-brand d-flex align-items-center gap-2 font-display fw-bold text-primary-accent text-nowrap"
+          href="#top"
+          id="brandScrollTop"
+        >
+          <i class="bi bi-terminal" aria-hidden="true"></i>
+          <span>SWASTHIK.DEV</span>
+        </a>
+
+        <!-- Mobile Menu Toggle -->
+        <button
+          class="navbar-toggler border-0 text-primary-accent shadow-none"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarContent"
+          aria-controls="navbarContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation menu"
+        >
+          <i class="bi bi-list fs-3" aria-hidden="true"></i>
+        </button>
+
+        <!-- Zone 2 + Zone 3 -->
+        <div class="collapse navbar-collapse" id="navbarContent">
+          <ul class="navbar-nav mx-auto mb-2 mb-md-0 gap-md-3">
+            <li class="nav-item">
+              <a class="nav-link font-mono nav-item-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link font-mono nav-item-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link font-mono nav-item-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link font-mono nav-item-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link font-mono nav-item-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+
+          <div class="d-flex pt-2 pt-md-0">
+            <button
+              type="button"
+              id="navResumeBtn"
+              class="btn btn-resume-outline rounded-pill font-mono d-inline-flex align-items-center gap-2 text-nowrap"
+            >
+              <span>Resume</span>
+              <i class="bi bi-download" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="top" class="hero-section position-relative d-flex align-items-center overflow-hidden">
+      <div class="shader-wrapper" aria-hidden="true">
+        <canvas id="heroShaderCanvas"></canvas>
+      </div>
+      <div class="hero-center-glow" aria-hidden="true"></div>
+
+      <div class="container portfolio-container position-relative z-2 py-5">
+        <div class="row align-items-center gy-5">
+          <!-- Left Typographic Column -->
+          <div class="col-12 col-md-6 text-center text-md-start">
+            <span class="d-inline-block font-mono text-uppercase hero-kicker mb-3">
+              Hello, I am
+            </span>
+            <h1 class="font-display hero-title mb-2">
+              SWASTHIK<br />ACHAR
+            </h1>
+            <h2 class="font-display hero-role mb-4">Software Engineer</h2>
+            <p class="hero-bio mx-auto mx-md-0 mb-4">
+              Building scalable, high-performance web apps with Python and JavaScript. Focused on
+              clean code and robust architectures.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-md-start mb-5">
+              <a href="#projects" class="btn glow-btn rounded-pill font-mono px-4 py-2 text-nowrap">
+                View Projects
+              </a>
+              <a href="#contact" class="btn ghost-glow-btn rounded-pill font-mono px-4 py-2 text-nowrap">
+                Contact Me
+              </a>
+            </div>
+
+            <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-3">
+              <a
+                href="https://github.com/swasthikachar"
+                target="_blank"
+                rel="noreferrer"
+                class="hero-icon-link"
+                aria-label="GitHub Profile"
+                title="GitHub Profile"
+              >
+                <i class="bi bi-code-slash" aria-hidden="true"></i>
+              </a>
+              <a
+                href="#skills"
+                class="hero-icon-link"
+                aria-label="Jump to Technical Arsenal"
+                title="Technical Arsenal"
+              >
+                <i class="bi bi-terminal" aria-hidden="true"></i>
+              </a>
+              <button
+                type="button"
+                id="heroCopyEmailBtn"
+                class="hero-icon-link border-0 bg-transparent"
+                aria-label="Copy Email Address"
+                title="Copy swasthikacharya02@gmail.com"
+              >
+                <i class="bi bi-envelope" aria-hidden="true"></i>
+              </button>
+              <a
+                href="#contact"
+                class="hero-icon-link"
+                aria-label="Contact Form"
+                title="Get in touch"
+              >
+                <i class="bi bi-telephone" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Portrait Column with Orbital Rings -->
+          <div class="col-12 col-md-6 d-flex justify-content-center">
+            <div class="orbital-frame position-relative d-flex align-items-center justify-content-center">
+              <div class="orbital-ring-outer" aria-hidden="true"></div>
+              <div class="orbital-ring-inner" aria-hidden="true"></div>
+              <div class="hero-portrait-clip">
+                <img
+                  id="heroPortraitImg"
+                  src="src/assets/images/swasthik_portrait.png"
+                  alt="Swasthik Achar Portrait"
+                  referrerpolicy="no-referrer"
+                  class="hero-portrait-img"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a
+        href="#about"
+        class="scroll-down-cue"
+        aria-label="Scroll to About section"
+      >
+        <i class="bi bi-chevron-double-down fs-4" aria-hidden="true"></i>
+      </a>
+    </header>
+
+    <main>
+      <!-- About Section -->
+      <section id="about" class="section-block position-relative overflow-hidden">
+        <div class="ambient-glow ambient-glow-top-right" aria-hidden="true"></div>
+        <div class="container portfolio-container position-relative z-1">
+          <div class="d-flex align-items-center gap-3 mb-5">
+            <span class="section-line bg-primary-line" aria-hidden="true"></span>
+            <h2 class="font-display section-heading mb-0">About Me</h2>
+          </div>
+
+          <div class="row align-items-center gy-5 gx-md-5">
+            <div class="col-12 col-md-4 d-flex justify-content-center">
+              <div class="about-avatar-outer">
+                <div class="about-avatar-inner">
+                  <img
+                    id="aboutPortraitImg"
+                    src="src/assets/images/swasthik_portrait.png"
+                    alt="Swasthik Achar"
+                    referrerpolicy="no-referrer"
+                    class="about-portrait-img"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-8">
+              <div class="glass-card p-4 p-md-5 rounded-4 position-relative overflow-hidden">
+                <div class="card-corner-glow" aria-hidden="true"></div>
+                <p class="lead-prose mb-4">
+                  I am a detail-oriented Software Engineer with a passion for building robust backend
+                  systems and intuitive user interfaces. With 2 years of professional experience, I've
+                  honed my skills in Python and JavaScript ecosystems, thriving in fast-paced
+                  environments where performance and scalability are paramount.
+                </p>
+                <p class="muted-prose mb-4">
+                  My expertise lies in developing asynchronous web applications using frameworks like
+                  Tornado and FastAPI. I enjoy tackling complex architectural challenges and
+                  translating them into clean, maintainable code. Whether it's optimizing database
+                  queries or crafting a seamless API, I approach every problem with a late-night
+                  coder's dedication.
+                </p>
+
+                <div class="d-flex align-items-center gap-4 pt-2">
+                  <div>
+                    <div class="font-display stat-number tabular-nums">2+</div>
+                    <div class="font-mono stat-label">Years Exp.</div>
+                  </div>
+                  <div class="stat-divider" aria-hidden="true"></div>
+                  <div>
+                    <div class="font-display stat-number tabular-nums">10+</div>
+                    <div class="font-mono stat-label">Projects</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills" class="section-block section-surface-alt position-relative">
+        <div class="container portfolio-container">
+          <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 mb-5">
+            <div class="d-flex align-items-center gap-3">
+              <span class="section-line bg-secondary-line" aria-hidden="true"></span>
+              <h2 class="font-display section-heading mb-0">Technical Arsenal</h2>
+            </div>
+            <p class="font-mono small text-secondary-muted mb-0">
+              Select any technology to inspect context
+            </p>
+          </div>
+
+          <div id="skillsGrid" class="row g-4"></div>
+
+          <!-- Selected Skill Readout + Soft Skills -->
+          <div class="glass-card mt-4 p-4 rounded-4 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <span id="selectedSkillName" class="font-mono text-uppercase small text-secondary-accent fw-semibold">
+                Tornado
+              </span>
+              <span class="text-muted-divider" aria-hidden="true">/</span>
+              <span id="selectedSkillNote" class="small text-light-emphasis">
+                High-concurrency asynchronous Python web server
+              </span>
+            </div>
+            <div class="d-flex flex-wrap align-items-center gap-2 small">
+              <span class="font-mono text-uppercase text-secondary-muted">Soft Skills:</span>
+              <span class="text-on-surface">Problem Solving</span>
+              <span class="text-muted-divider" aria-hidden="true">&middot;</span>
+              <span class="text-on-surface">Team Collaboration</span>
+              <span class="text-muted-divider" aria-hidden="true">&middot;</span>
+              <span class="text-on-surface">Adaptability</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="section-block position-relative overflow-hidden">
+        <div class="ambient-glow-alt ambient-glow-bottom-left" aria-hidden="true"></div>
+        <div class="container portfolio-container position-relative z-1">
+          <div class="d-flex align-items-center gap-3 mb-5">
+            <span class="section-line bg-primary-line" aria-hidden="true"></span>
+            <h2 class="font-display section-heading mb-0">Professional Experience</h2>
+          </div>
+
+          <div class="timeline-wrapper position-relative">
+            <div class="timeline-line" aria-hidden="true"></div>
+
+            <div class="timeline-item position-relative">
+              <div class="timeline-node" aria-hidden="true"></div>
+              <article class="glass-card glass-card-interactive p-4 p-md-5 rounded-4">
+                <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3 pb-4 mb-4 border-bottom border-subtle-line">
+                  <div>
+                    <h3 class="font-display fs-3 fw-semibold mb-1 text-on-surface">
+                      Software Engineer
+                    </h3>
+                    <p class="mb-0 text-primary-accent fw-medium">
+                      QuickMetrix Social Listening Software
+                    </p>
+                  </div>
+                  <span class="font-mono period-tag tabular-nums align-self-start align-self-sm-center">
+                    Oct 2022 - Present
+                  </span>
+                </div>
+
+                <ul class="experience-list list-unstyled mb-4">
+                  <li>
+                    Spearheaded the migration of backend services from Python 2 to Python 3,
+                    achieving a <strong class="text-primary-accent tabular-nums">30% boost</strong>
+                    in overall application performance.
+                  </li>
+                  <li>
+                    Architected and deployed scalable AI-driven backend services using FastAPI and
+                    Tornado frameworks.
+                  </li>
+                  <li>
+                    Optimized complex MongoDB aggregation pipelines to handle large volumes of
+                    social media data efficiently.
+                  </li>
+                  <li>
+                    Implemented robust caching strategies with Redis to minimize database load and
+                    improve response times.
+                  </li>
+                </ul>
+
+                <div class="pt-3 border-top border-subtle-line d-flex flex-wrap align-items-center gap-2 font-mono small text-secondary-accent">
+                  <span>Python 3</span>
+                  <span class="text-muted-divider" aria-hidden="true">&middot;</span>
+                  <span>FastAPI</span>
+                  <span class="text-muted-divider" aria-hidden="true">&middot;</span>
+                  <span>Tornado</span>
+                  <span class="text-muted-divider" aria-hidden="true">&middot;</span>
+                  <span>MongoDB</span>
+                  <span class="text-muted-divider" aria-hidden="true">&middot;</span>
+                  <span>Redis</span>
+                  <span class="text-muted-divider" aria-hidden="true">&middot;</span>
+                  <span>NGINX</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section id="projects" class="section-block section-surface-dark position-relative">
+        <div class="container portfolio-container">
+          <div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-4 mb-5">
+            <div class="d-flex align-items-center gap-3">
+              <span class="section-line bg-secondary-line" aria-hidden="true"></span>
+              <h2 class="font-display section-heading mb-0">Featured Projects</h2>
+            </div>
+
+            <div
+              id="projectFilterTabs"
+              class="filter-tab-bar d-inline-flex align-items-center gap-1 p-1 rounded-3 align-self-start"
+              role="tablist"
+              aria-label="Filter projects by platform"
+            >
+              <button
+                type="button"
+                class="btn filter-tab active font-mono"
+                data-filter="All"
+                role="tab"
+                aria-selected="true"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="btn filter-tab font-mono"
+                data-filter="Web & Backend"
+                role="tab"
+                aria-selected="false"
+              >
+                Web &amp; Backend
+              </button>
+              <button
+                type="button"
+                class="btn filter-tab font-mono"
+                data-filter="Android"
+                role="tab"
+                aria-selected="false"
+              >
+                Android
+              </button>
+            </div>
+          </div>
+
+          <div id="projectsGrid" class="row g-4"></div>
+        </div>
+      </section>
+
+      <!-- Education & Languages Section -->
+      <section class="section-block position-relative">
+        <div class="container portfolio-container">
+          <div class="row g-5">
+            <!-- Education -->
+            <div class="col-12 col-lg-6">
+              <div class="d-flex align-items-center gap-3 mb-4">
+                <span class="section-line-sm bg-primary-line" aria-hidden="true"></span>
+                <h2 class="font-display section-heading mb-0">Education</h2>
+              </div>
+
+              <div class="d-flex flex-column gap-3">
+                <div class="glass-card p-4 rounded-3 border-edu-primary">
+                  <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2">
+                    <h3 class="font-display fs-5 fw-semibold mb-1 text-on-surface">
+                      AJIET Mangaluru
+                    </h3>
+                    <span class="font-mono small text-primary-accent">Graduated</span>
+                  </div>
+                  <p class="mb-0 text-secondary-muted">Bachelor of Engineering</p>
+                </div>
+
+                <div class="glass-card p-4 rounded-3 border-edu-secondary opacity-90">
+                  <h3 class="font-display fs-5 fw-semibold mb-1 text-on-surface">
+                    Vidyadayinee PU College, Surathkal
+                  </h3>
+                  <p class="mb-0 text-secondary-muted">Pre-University Course (PUC)</p>
+                </div>
+
+                <div class="glass-card p-4 rounded-3 border-edu-muted opacity-75">
+                  <h3 class="font-display fs-5 fw-semibold mb-1 text-on-surface">
+                    KREC English Medium High School
+                  </h3>
+                  <p class="mb-0 text-secondary-muted">SSLC</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="col-12 col-lg-6">
+              <div class="d-flex align-items-center gap-3 mb-4">
+                <span class="section-line-sm bg-secondary-line" aria-hidden="true"></span>
+                <h2 class="font-display section-heading mb-0">Languages</h2>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-6">
+                  <div class="glass-card p-4 rounded-4 text-center h-100 d-flex flex-column justify-content-center">
+                    <div class="font-display fs-5 fw-medium text-on-surface">English</div>
+                    <div class="font-mono small text-secondary-muted mt-1">Fluent</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="glass-card p-4 rounded-4 text-center h-100 d-flex flex-column justify-content-center">
+                    <div class="font-display fs-5 fw-medium text-on-surface">Hindi</div>
+                    <div class="font-mono small text-secondary-muted mt-1">Fluent</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="glass-card p-4 rounded-4 text-center h-100 d-flex flex-column justify-content-center">
+                    <div class="font-display fs-5 fw-medium text-on-surface">Kannada</div>
+                    <div class="font-mono small text-secondary-muted mt-1">Native</div>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="glass-card p-4 rounded-4 text-center h-100 d-flex flex-column justify-content-center">
+                    <div class="font-display fs-5 fw-medium text-on-surface">Tulu</div>
+                    <div class="font-mono small text-secondary-muted mt-1">Native</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section-block section-surface-lowest position-relative">
+        <div class="contact-radial-glow" aria-hidden="true"></div>
+        <div class="container portfolio-container position-relative z-1">
+          <div class="text-center mb-5">
+            <h2 class="font-display contact-heading fw-bold mb-3">Get in Touch</h2>
+            <p class="text-secondary-muted mx-auto mb-4 contact-subtext">
+              Interested in collaborating or have a role that fits my stack? Send a message below
+              or reach out directly.
+            </p>
+            <button
+              type="button"
+              id="contactCopyEmailBtn"
+              class="btn btn-copy-email font-mono d-inline-flex align-items-center gap-2"
+            >
+              <i class="bi bi-copy" aria-hidden="true"></i>
+              <span>swasthikacharya02@gmail.com</span>
+            </button>
+          </div>
+
+          <div class="mx-auto contact-card-wrap">
+            <div class="glass-card p-4 p-md-5 rounded-4 position-relative overflow-hidden">
+              <div class="contact-top-line" aria-hidden="true"></div>
+              <i class="bi bi-terminal contact-bg-icon" aria-hidden="true"></i>
+
+              <form id="contactForm" class="position-relative z-1" novalidate>
+                <div class="row g-3 mb-3">
+                  <div class="col-12 col-md-6">
+                    <label for="contactName" class="form-label font-mono small text-primary-accent">
+                      Name
+                    </label>
+                    <input
+                      type="text"
+                      class="form-control portfolio-input"
+                      id="contactName"
+                      placeholder="Enter your name"
+                      required
+                    />
+                  </div>
+                  <div class="col-12 col-md-6">
+                    <label for="contactEmail" class="form-label font-mono small text-primary-accent">
+                      Email
+                    </label>
+                    <input
+                      type="email"
+                      class="form-control portfolio-input"
+                      id="contactEmail"
+                      placeholder="Enter your email"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="contactMessage" class="form-label font-mono small text-primary-accent">
+                    Message
+                  </label>
+                  <textarea
+                    class="form-control portfolio-input"
+                    id="contactMessage"
+                    rows="4"
+                    placeholder="Tell me about your project or engineering opportunity..."
+                    required
+                  ></textarea>
+                </div>
+
+                <div id="contactFormError" class="alert alert-danger py-2 px-3 small d-none" role="alert"></div>
+
+                <button
+                  type="submit"
+                  class="btn glow-btn w-100 py-3 rounded-3 font-mono fw-bold d-flex align-items-center justify-content-center gap-2"
+                >
+                  <span>Send Message</span>
+                  <i class="bi bi-send" aria-hidden="true"></i>
+                </button>
+              </form>
+
+              <div id="contactSuccessState" class="text-center py-4 d-none position-relative z-1">
+                <div class="success-icon-circle mx-auto mb-3">
+                  <i class="bi bi-check-lg fs-4" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-display fs-4 fw-semibold text-on-surface mb-2">Message Sent</h3>
+                <p class="small text-secondary-muted mx-auto mb-4" style="max-width: 420px;">
+                  Thank you for reaching out. Your note has been recorded—or email
+                  <a href="mailto:swasthikacharya02@gmail.com" class="text-primary-accent">
+                    swasthikacharya02@gmail.com
+                  </a>
+                  directly anytime.
+                </p>
+                <button
+                  type="button"
+                  id="sendAnotherBtn"
+                  class="btn ghost-glow-btn rounded-3 font-mono px-4 py-2 small"
+                >
+                  Send Another Message
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="portfolio-footer py-5">
+      <div class="container portfolio-container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-4">
+          <a href="#top" class="font-display fs-5 fw-bold text-primary-accent text-decoration-none text-nowrap">
+            SWASTHIK.DEV
+          </a>
+
+          <div class="d-flex flex-wrap justify-content-center gap-4 font-mono small">
+            <a
+              href="https://github.com/swasthikachar"
+              target="_blank"
+              rel="noreferrer"
+              class="footer-link text-decoration-none"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://linkedin.com/in/swasthikachar"
+              target="_blank"
+              rel="noreferrer"
+              class="footer-link text-decoration-none"
+            >
+              LinkedIn
+            </a>
+            <a href="mailto:swasthikacharya02@gmail.com" class="footer-link text-decoration-none">
+              Email
+            </a>
+            <button
+              type="button"
+              id="footerResumeBtn"
+              class="btn btn-link p-0 footer-link font-mono small text-decoration-none"
+            >
+              Resume
+            </button>
+          </div>
+
+          <div class="font-mono small text-secondary-accent opacity-75">
+            &copy; 2026 Swasthik Achar
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Details Bootstrap Modal -->
+    <div
+      class="modal fade"
+      id="projectModal"
+      tabindex="-1"
+      aria-labelledby="projectModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+        <div class="modal-content portfolio-modal-content overflow-hidden">
+          <div class="position-relative modal-banner-wrap">
+            <img
+              id="projectModalImg"
+              src=""
+              alt=""
+              referrerpolicy="no-referrer"
+              class="w-100 h-100 object-fit-cover"
+            />
+            <div class="modal-banner-scrim" aria-hidden="true"></div>
+            <button
+              type="button"
+              class="btn-close-custom"
+              data-bs-dismiss="modal"
+              aria-label="Close project details"
+            >
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="modal-body p-4 p-md-5">
+            <div id="projectModalMeta" class="font-mono small text-secondary-accent mb-2"></div>
+            <h3 id="projectModalTitle" class="font-display fs-3 fw-bold text-on-surface mb-3"></h3>
+            <p id="projectModalSummary" class="text-on-surface-variant mb-4"></p>
+
+            <h4 class="font-mono small text-uppercase text-primary-accent mb-2">
+              Architecture &amp; Implementation
+            </h4>
+            <p id="projectModalArchitecture" class="small text-secondary-muted mb-4"></p>
+
+            <h4 class="font-mono small text-uppercase text-primary-accent mb-2">
+              Key Highlights
+            </h4>
+            <ul id="projectModalHighlights" class="experience-list list-unstyled small mb-4"></ul>
+
+            <div class="pt-3 border-top border-subtle-line d-flex flex-wrap align-items-center justify-content-between gap-3">
+              <div id="projectModalStack" class="font-mono small text-secondary-accent"></div>
+              <a
+                id="projectModalRepo"
+                href="https://github.com/swasthikachar"
+                target="_blank"
+                rel="noreferrer"
+                class="btn glow-btn rounded-3 font-mono small d-inline-flex align-items-center gap-2"
+              >
+                <span>View Repository</span>
+                <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Resume Preview Bootstrap Modal -->
+    <div
+      class="modal fade"
+      id="resumeModal"
+      tabindex="-1"
+      aria-labelledby="resumeModalTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+        <div class="modal-content portfolio-modal-content">
+          <div class="modal-header border-bottom border-subtle-line px-4 py-3 d-flex justify-content-between align-items-center gap-3">
+            <div>
+              <h3 id="resumeModalTitle" class="font-display fs-5 fw-bold mb-0 text-on-surface">
+                Swasthik Achar — Resume
+              </h3>
+              <p class="font-mono small text-secondary-muted mb-0">
+                Software Engineer &middot; swasthikacharya02@gmail.com
+              </p>
+            </div>
+            <div class="d-flex align-items-center gap-2">
+              <button
+                type="button"
+                id="printResumeBtn"
+                class="btn btn-outline-secondary btn-sm font-mono d-none d-sm-inline-flex align-items-center gap-1"
+              >
+                <i class="bi bi-printer" aria-hidden="true"></i>
+                <span>Print</span>
+              </button>
+              <button
+                type="button"
+                id="downloadResumeBtn"
+                class="btn glow-btn btn-sm font-mono d-inline-flex align-items-center gap-1"
+              >
+                <i class="bi bi-download" aria-hidden="true"></i>
+                <span>Download</span>
+              </button>
+              <button
+                type="button"
+                class="btn-close-custom position-static"
+                data-bs-dismiss="modal"
+                aria-label="Close resume preview"
+              >
+                <i class="bi bi-x-lg" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="modal-body p-4 p-md-5 small">
+            <div class="mb-4">
+              <h4 class="font-mono small text-uppercase text-primary-accent mb-2">Summary</h4>
+              <p class="text-on-surface-variant mb-0">
+                Detail-oriented Software Engineer with 2 years of experience building scalable
+                asynchronous backend systems using Python (FastAPI, Tornado), MongoDB, Redis, and
+                JavaScript.
+              </p>
+            </div>
+
+            <div class="mb-4">
+              <h4 class="font-mono small text-uppercase text-primary-accent mb-2">Experience</h4>
+              <div class="d-flex flex-wrap justify-content-between gap-2 mb-2">
+                <strong class="font-display text-on-surface">
+                  Software Engineer &middot; QuickMetrix Social Listening Software
+                </strong>
+                <span class="font-mono text-secondary-accent tabular-nums">Oct 2022 - Present</span>
+              </div>
+              <ul class="experience-list list-unstyled text-secondary-muted mb-0">
+                <li>
+                  Spearheaded Python 2 to Python 3 backend migration, achieving a 30% boost in
+                  overall application performance.
+                </li>
+                <li>
+                  Architected AI-driven backend services using FastAPI and Tornado frameworks.
+                </li>
+                <li>
+                  Optimized complex MongoDB aggregation pipelines and implemented Redis caching.
+                </li>
+              </ul>
+            </div>
+
+            <div class="mb-4">
+              <h4 class="font-mono small text-uppercase text-primary-accent mb-2">
+                Technical Skills
+              </h4>
+              <div class="d-flex flex-column gap-1 text-on-surface-variant">
+                <div>
+                  <span class="font-mono text-secondary-accent">Languages:</span> Python &middot;
+                  JavaScript &middot; Java &middot; SQL &middot; HTML &middot; CSS &middot; C/C++
+                  &middot; PHP
+                </div>
+                <div>
+                  <span class="font-mono text-secondary-accent">Frameworks:</span> Tornado &middot;
+                  FastAPI &middot; Bootstrap &middot; MongoDB &middot; Redis &middot; NGINX
+                  &middot; jQuery &middot; Mako &middot; pandas
+                </div>
+                <div>
+                  <span class="font-mono text-secondary-accent">Tools:</span> Git &middot; VS Code
+                  &middot; Android Studio &middot; Postman &middot; Cursor
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="font-mono small text-uppercase text-primary-accent mb-2">Education</h4>
+              <div class="d-flex justify-content-between gap-2 mb-1">
+                <span class="text-on-surface fw-medium">
+                  AJIET Mangaluru — Bachelor of Engineering
+                </span>
+                <span class="font-mono text-secondary-muted">Graduated</span>
+              </div>
+              <div class="text-secondary-muted">
+                Govt PU College Navunda — Pre-University Course (PUC)
+              </div>
+              <div class="text-secondary-muted">
+                Govt Higher primary School Navunda — SSLC
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Clipboard Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div
+        id="copyEmailToast"
+        class="toast portfolio-toast align-items-center border-0"
+        role="status"
+        aria-live="polite"
+        aria-atomic="true"
+      >
+        <div class="d-flex align-items-center gap-2 px-3 py-2 font-mono small text-primary-accent">
+          <i class="bi bi-check-lg text-secondary-accent" aria-hidden="true"></i>
+          <span>Copied swasthikacharya02@gmail.com</span>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="src/js/portfolio-data.js"></script>
+    <script src="src/js/shader.js"></script>
+    <script src="src/main.js"></script>
+  </body>
+</html>

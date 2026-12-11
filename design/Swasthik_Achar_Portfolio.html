@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Swasthik Achar | Software Engineer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "border-glow": "rgba(139, 92, 246, 0.3)",
+                      "secondary": "#d0bcff",
+                      "on-tertiary-fixed-variant": "#7d2d00",
+                      "on-primary-fixed-variant": "#003ea8",
+                      "on-secondary": "#3c0091",
+                      "on-secondary-fixed-variant": "#5516be",
+                      "on-secondary-fixed": "#23005c",
+                      "tertiary": "#ffb596",
+                      "tertiary-fixed-dim": "#ffb596",
+                      "on-tertiary-fixed": "#360f00",
+                      "on-tertiary": "#581e00",
+                      "tertiary-fixed": "#ffdbcd",
+                      "on-surface": "#e4e1e9",
+                      "text-secondary": "#94A3B8",
+                      "on-tertiary-container": "#ffede6",
+                      "surface-container-highest": "#35343a",
+                      "on-secondary-container": "#c4abff",
+                      "secondary-fixed": "#e9ddff",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "on-error": "#690005",
+                      "secondary-fixed-dim": "#d0bcff",
+                      "surface": "#131318",
+                      "on-background": "#e4e1e9",
+                      "surface-variant": "#35343a",
+                      "tertiary-container": "#bc4800",
+                      "accent-maroon": "#450A0A",
+                      "surface-container-high": "#2a292f",
+                      "secondary-container": "#571bc1",
+                      "surface-bright": "#39383e",
+                      "accent-amber": "#78350F",
+                      "surface-container-lowest": "#0e0e13",
+                      "surface-container": "#1f1f25",
+                      "on-surface-variant": "#c3c6d7",
+                      "inverse-surface": "#e4e1e9",
+                      "on-primary-container": "#eeefff",
+                      "surface-glass": "rgba(15, 15, 20, 0.7)",
+                      "error": "#ffb4ab",
+                      "inverse-on-surface": "#303036",
+                      "surface-container-low": "#1b1b20",
+                      "on-primary": "#002a78",
+                      "surface-dim": "#131318",
+                      "on-error-container": "#ffdad6",
+                      "background": "#131318",
+                      "outline": "#8d90a0",
+                      "primary-fixed": "#dbe1ff",
+                      "inverse-primary": "#0053db",
+                      "primary": "#b4c5ff",
+                      "text-primary": "#F1F5F9",
+                      "error-container": "#93000a",
+                      "outline-variant": "#434655",
+                      "surface-tint": "#b4c5ff",
+                      "on-primary-fixed": "#00174b",
+                      "primary-container": "#2563eb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-gap": "120px",
+                      "unit": "8px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "container-max": "1200px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Space Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Space Grotesk"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "code-block": [
+                              "JetBrains Mono"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Space Grotesk"
+                      ],
+                      "headline-md": [
+                              "Space Grotesk"
+                      ],
+                      "label-mono": [
+                              "JetBrains Mono"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "code-block": [
+                              "14px",
+                              {
+                                      "lineHeight": "22px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "72px",
+                              {
+                                      "lineHeight": "80px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-mono": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: #0e0e13;
+            color: #e4e1e9;
+            overflow-x: hidden;
+        }
+        
+        .glow-btn {
+            background: linear-gradient(90deg, #b4c5ff, #d0bcff);
+            background-size: 200% auto;
+            transition: 0.5s;
+            box-shadow: 0 0 20px rgba(180, 197, 255, 0.4);
+        }
+        .glow-btn:hover {
+            background-position: right center;
+            box-shadow: 0 0 30px rgba(208, 188, 255, 0.6);
+        }
+
+        .ghost-glow-btn {
+            background: transparent;
+            border: 1px solid #b4c5ff;
+            box-shadow: inset 0 0 10px rgba(180, 197, 255, 0.1), 0 0 10px rgba(180, 197, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .ghost-glow-btn:hover {
+            box-shadow: inset 0 0 20px rgba(180, 197, 255, 0.3), 0 0 20px rgba(180, 197, 255, 0.3);
+            text-shadow: 0 0 8px rgba(180, 197, 255, 0.8);
+        }
+
+        .glass-card {
+            background: rgba(31, 31, 37, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(139, 92, 246, 0.15);
+            transition: all 0.3s ease;
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(139, 92, 246, 0.5);
+            box-shadow: 0 10px 30px -10px rgba(139, 92, 246, 0.3);
+        }
+
+        .tag-chip {
+            background: rgba(180, 197, 255, 0.1);
+            border: 1px solid rgba(180, 197, 255, 0.2);
+            transition: all 0.2s ease;
+        }
+        .tag-chip:hover {
+            background: rgba(180, 197, 255, 0.2);
+            border-color: rgba(180, 197, 255, 0.5);
+            box-shadow: 0 0 15px rgba(180, 197, 255, 0.2);
+        }
+
+        .ambient-glow {
+            position: absolute;
+            width: 60vw;
+            height: 60vw;
+            background: radial-gradient(circle, rgba(69,10,10,0.15) 0%, rgba(14,14,19,0) 70%);
+            border-radius: 50%;
+            z-index: -1;
+            pointer-events: none;
+        }
+        .ambient-glow-alt {
+            position: absolute;
+            width: 50vw;
+            height: 50vw;
+            background: radial-gradient(circle, rgba(120,53,15,0.1) 0%, rgba(14,14,19,0) 70%);
+            border-radius: 50%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0e0e13; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #35343a; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #571bc1; 
+        }
+    </style>
+</head>
+<body class="antialiased">
+<!-- Navigation (TopAppBar) -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-surface-glass border-b border-glow shadow-[0_0_20px_rgba(139,92,246,0.1)]">
+<div class="flex justify-between items-center px-gutter max-w-container-max mx-auto h-16">
+<div class="flex items-center gap-2 cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-primary dark:text-primary">terminal</span>
+<span class="font-headline-md text-headline-md font-bold tracking-tighter text-primary">SWASTHIK.DEV</span>
+</div>
+<div class="hidden md:flex gap-6 items-center">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors hover:text-secondary duration-300" href="#about">About</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors hover:text-secondary duration-300" href="#skills">Skills</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors hover:text-secondary duration-300" href="#experience">Experience</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors hover:text-secondary duration-300" href="#projects">Projects</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors hover:text-secondary duration-300" href="#contact">Contact</a>
+</div>
+<button class="hidden md:flex items-center gap-2 px-4 py-2 rounded-full font-label-mono text-label-mono text-primary border border-primary hover:bg-primary/10 transition-colors">
+                RESUME
+                <span class="material-symbols-outlined text-[18px]">download</span>
+</button>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden">
+<!-- STITCH_SHADER_START:ANIMATION_7 class="absolute inset-0 w-full h-full z-0" -->
+<div class="absolute inset-0 w-full h-full z-0" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_7" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_7');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+varying vec2 v_texCoord;
+uniform float u_time;
+uniform vec2 u_resolution;
+uniform vec2 u_mouse;
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Base deep charcoal background (#0A0A0F)
+    vec3 baseBg = vec3(0.039, 0.039, 0.059);
+    
+    // Very slow, subtle ambient drift
+    vec2 center = vec2(
+        0.5 + 0.15 * sin(u_time * 0.12),
+        0.55 + 0.1 * cos(u_time * 0.09)
+    );
+    
+    float dist = length(uv - center);
+    
+    // Soft, wide radial falloff for a minimalist atmospheric glow
+    float glow = smoothstep(0.85, 0.0, dist);
+    glow = pow(glow, 2.2) * 0.22;
+    
+    // Subtle blend between electric blue (#2563EB) and violet (#8B5CF6)
+    vec3 blue = vec3(0.145, 0.388, 0.922);
+    vec3 violet = vec3(0.545, 0.361, 0.965);
+    vec3 accent = mix(blue, violet, 0.5 + 0.5 * sin(u_time * 0.1 + uv.x));
+    
+    vec3 finalColor = baseBg + accent * glow;
+    
+    gl_FragColor = vec4(finalColor, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_7 -->
+<!-- Central Glow behind subject -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-[radial-gradient(circle,rgba(87,27,193,0.2)_0%,rgba(14,14,19,0)_70%)] z-0 blur-3xl pointer-events-none"></div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-gutter flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="w-full md:w-1/2 flex flex-col items-center md:items-start text-center md:text-left">
+<span class="font-label-mono text-label-mono text-secondary mb-4 tracking-widest uppercase">Hello, I am</span>
+<h1 class="font-display-lg text-display-lg text-text-primary mb-2 drop-shadow-[0_0_15px_rgba(255,255,255,0.1)]">SWASTHIK<br/>ACHAR</h1>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">Software Engineer</h2>
+<p class="font-body-lg text-body-lg text-text-secondary mb-8 max-w-[500px]">
+                    Building scalable, high-performance web apps with Python and JavaScript. Focused on clean code and robust architectures.
+                </p>
+<div class="flex flex-wrap gap-4 justify-center md:justify-start mb-12">
+<a class="glow-btn px-8 py-3 rounded-full font-label-mono text-label-mono text-[#00174b] font-bold tracking-wide" href="#projects">
+                        View Projects
+                    </a>
+<a class="ghost-glow-btn px-8 py-3 rounded-full font-label-mono text-label-mono text-primary tracking-wide" href="#contact">
+                        Contact Me
+                    </a>
+</div>
+<div class="flex gap-6">
+<a class="text-text-secondary hover:text-primary transition-colors hover:drop-shadow-[0_0_8px_rgba(180,197,255,0.8)]" href="#"><span class="material-symbols-outlined text-[28px]">code</span></a>
+<a class="text-text-secondary hover:text-primary transition-colors hover:drop-shadow-[0_0_8px_rgba(180,197,255,0.8)]" href="#"><span class="material-symbols-outlined text-[28px]">terminal</span></a>
+<a class="text-text-secondary hover:text-primary transition-colors hover:drop-shadow-[0_0_8px_rgba(180,197,255,0.8)]" href="#"><span class="material-symbols-outlined text-[28px]">mail</span></a>
+<a class="text-text-secondary hover:text-primary transition-colors hover:drop-shadow-[0_0_8px_rgba(180,197,255,0.8)]" href="#"><span class="material-symbols-outlined text-[28px]">phone_iphone</span></a>
+</div>
+</div>
+<div class="w-full md:w-1/2 flex justify-center relative">
+<div class="relative w-[300px] h-[300px] md:w-[500px] md:h-[500px]">
+<div class="absolute inset-0 border-2 border-dashed border-secondary/30 rounded-full animate-[spin_60s_linear_infinite]"></div>
+<div class="absolute inset-4 border border-primary/20 rounded-full animate-[spin_40s_linear_infinite_reverse]"></div>
+<img alt="Swasthik Achar Portrait" class="absolute inset-0 w-full h-full object-contain drop-shadow-[0_0_30px_rgba(87,27,193,0.3)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6VifAMHC1Jul0gRCXNeG32VqgUfJ9YBrUd3_A0Qw-EhXWo7pqfzt_8WNX4xDmNllA-g7qAoWLMIk3lAjbFW7cZcGItGkOOa-IDhyzeA9iljCRMiIVzBR7h5LQMobJLtBXClgbrHAjg066Up2CLRTY5qs7vQwiwLI0rNK0jbLz4aIWTnao4zOWnrAH_zyyoA7FSOhmK4MBkZeUClpTtdwxyOvh4npzUg7OAuiFwgYJpMwS34b1bDq1"/>
+</div>
+</div>
+</div>
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-text-secondary text-[32px]">keyboard_double_arrow_down</span>
+</div>
+</header>
+<!-- About Section -->
+<section class="py-section-gap relative" id="about">
+<div class="ambient-glow top-0 right-0"></div>
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex items-center gap-4 mb-12">
+<span class="w-12 h-px bg-primary"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">About Me</h2>
+</div>
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-full md:w-1/3 flex justify-center">
+<div class="relative w-64 h-64 rounded-full p-2 bg-gradient-to-tr from-secondary-container to-surface-container-lowest shadow-[0_0_30px_rgba(87,27,193,0.2)]">
+<div class="w-full h-full rounded-full overflow-hidden border-2 border-surface bg-surface-container">
+<img alt="Swasthik Achar" class="w-full h-full object-cover scale-110 -translate-y-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6VifAMHC1Jul0gRCXNeG32VqgUfJ9YBrUd3_A0Qw-EhXWo7pqfzt_8WNX4xDmNllA-g7qAoWLMIk3lAjbFW7cZcGItGkOOa-IDhyzeA9iljCRMiIVzBR7h5LQMobJLtBXClgbrHAjg066Up2CLRTY5qs7vQwiwLI0rNK0jbLz4aIWTnao4zOWnrAH_zyyoA7FSOhmK4MBkZeUClpTtdwxyOvh4npzUg7OAuiFwgYJpMwS34b1bDq1"/>
+</div>
+<div class="absolute inset-0 rounded-full border border-primary/30 animate-pulse pointer-events-none"></div>
+</div>
+</div>
+<div class="w-full md:w-2/3">
+<div class="glass-card p-8 rounded-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/5 blur-[50px]"></div>
+<p class="font-body-lg text-body-lg text-on-surface mb-6 leading-relaxed">
+                            I am a detail-oriented Software Engineer with a passion for building robust backend systems and intuitive user interfaces. With 2 years of professional experience, I've honed my skills in Python and JavaScript ecosystems, thriving in fast-paced environments where performance and scalability are paramount.
+                        </p>
+<p class="font-body-md text-body-md text-text-secondary leading-relaxed mb-6">
+                            My expertise lies in developing asynchronous web applications using frameworks like Tornado and FastAPI. I enjoy tackling complex architectural challenges and translating them into clean, maintainable code. Whether it's optimizing database queries or crafting a seamless API, I approach every problem with a late-night coder's dedication.
+                        </p>
+<div class="flex items-center gap-4">
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-primary">2+</span>
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">Years Exp.</span>
+</div>
+<div class="h-12 w-px bg-outline-variant"></div>
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-primary">10+</span>
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">Projects</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap relative bg-surface-container-lowest/50" id="skills">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex items-center gap-4 mb-12">
+<span class="w-12 h-px bg-secondary"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">Technical Arsenal</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Languages -->
+<div class="glass-card p-6 rounded-xl flex flex-col">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary text-[28px]">code_blocks</span>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface">Languages</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-primary">Python</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-primary">JavaScript</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">Java</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-primary">SQL</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">HTML</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">CSS</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">C/C++</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">PHP</span>
+</div>
+</div>
+<!-- Technologies & Frameworks -->
+<div class="glass-card p-6 rounded-xl flex flex-col border-secondary/20">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary text-[28px]">account_tree</span>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface">Tech &amp; Frameworks</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-secondary font-bold">Tornado</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-secondary font-bold">FastAPI</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">Bootstrap</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-primary">MongoDB</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-primary">Redis</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">NGINX</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">jQuery</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">Mako</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">pandas</span>
+</div>
+</div>
+<!-- Tools -->
+<div class="glass-card p-6 rounded-xl flex flex-col">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-secondary text-[28px]">handyman</span>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface">Tools</h3>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-primary">Git</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-primary">VS Code</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-on-surface-variant">Android Studio</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-primary">Postman</span>
+<span class="tag-chip px-3 py-1.5 rounded-full font-label-mono text-label-mono text-secondary">Cursor</span>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-center">
+<div class="glass-card px-6 py-4 rounded-full inline-flex items-center gap-6">
+<span class="font-label-mono text-label-mono text-text-secondary uppercase">Soft Skills:</span>
+<span class="font-body-md text-body-md text-on-surface">Problem Solving</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-body-md text-body-md text-on-surface">Team Collaboration</span>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<span class="font-body-md text-body-md text-on-surface">Adaptability</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-section-gap relative" id="experience">
+<div class="ambient-glow-alt bottom-0 left-0"></div>
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex items-center gap-4 mb-12">
+<span class="w-12 h-px bg-primary"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">Professional Experience</h2>
+</div>
+<div class="relative pl-8 md:pl-0">
+<!-- Timeline Line -->
+<div class="absolute left-0 md:left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-secondary-container to-transparent -translate-x-1/2"></div>
+<!-- Experience Item -->
+<div class="relative w-full md:w-1/2 md:pr-12 md:text-right mb-12 group">
+<div class="absolute left-0 md:left-full md:-translate-x-1/2 top-6 w-4 h-4 rounded-full bg-surface border-2 border-primary group-hover:bg-primary group-hover:shadow-[0_0_15px_rgba(180,197,255,0.8)] transition-all z-10 -translate-x-[1.35rem] md:translate-x-[-50%]"></div>
+<div class="glass-card p-8 rounded-xl ml-4 md:ml-0 hover:border-primary/50 text-left">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 border-b border-outline-variant/30 pb-4">
+<div>
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Software Engineer</h3>
+<p class="font-body-md text-body-md text-primary font-medium">QuickMetrix Social Listening Software</p>
+</div>
+<div class="mt-2 md:mt-0 font-label-mono text-label-mono text-text-secondary bg-surface-container-high px-3 py-1 rounded-md">
+                                Oct 2022 - Present
+                            </div>
+</div>
+<ul class="space-y-3 font-body-md text-body-md text-on-surface-variant list-none pl-0">
+<li class="relative pl-5 before:content-['▹'] before:absolute before:left-0 before:text-secondary">
+                                Spearheaded the migration of backend services from Python 2 to Python 3, achieving a <strong class="text-primary font-semibold">30% boost</strong> in overall application performance.
+                            </li>
+<li class="relative pl-5 before:content-['▹'] before:absolute before:left-0 before:text-secondary">
+                                Architected and deployed scalable AI-driven backend services using FastAPI and Tornado frameworks.
+                            </li>
+<li class="relative pl-5 before:content-['▹'] before:absolute before:left-0 before:text-secondary">
+                                Optimized complex MongoDB aggregation pipelines to handle large volumes of social media data efficiently.
+                            </li>
+<li class="relative pl-5 before:content-['▹'] before:absolute before:left-0 before:text-secondary">
+                                Implemented robust caching strategies with Redis to minimize database load and improve response times.
+                            </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Section -->
+<section class="py-section-gap relative bg-surface-container-lowest/80" id="projects">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex items-center gap-4 mb-12">
+<span class="w-12 h-px bg-secondary"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">Featured Projects</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Project 1 -->
+<div class="glass-card rounded-xl overflow-hidden group flex flex-col h-full">
+<div class="h-48 bg-surface-container flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-[url('placeholder')] bg-cover bg-center opacity-20 group-hover:opacity-40 transition-opacity" data-alt="A stylized, glowing smartphone displaying a minimal, dark-themed note-taking application interface. The screen glows with soft blue and violet hues against a deep obsidian background, representing an Android app in a tech-focused setting. Clean, vector-like aesthetic."></div>
+<span class="material-symbols-outlined text-display-lg text-primary/50 group-hover:scale-110 transition-transform duration-500 relative z-10">description</span>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2 group-hover:text-primary transition-colors">Sticky Note (Android)</h3>
+<p class="font-body-md text-body-md text-text-secondary mb-6 flex-grow">
+                            A lightweight, efficient note-taking application for Android. Features intuitive UI, local storage management, and quick categorization capabilities.
+                        </p>
+<div class="flex justify-between items-center mt-auto pt-4 border-t border-outline-variant/30">
+<div class="flex gap-2">
+<span class="font-label-mono text-[12px] text-secondary">Java</span>
+<span class="font-label-mono text-[12px] text-secondary">Android SDK</span>
+</div>
+<a class="text-primary hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">open_in_new</span></a>
+</div>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="glass-card rounded-xl overflow-hidden group flex flex-col h-full">
+<div class="h-48 bg-surface-container flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-[url('placeholder')] bg-cover bg-center opacity-20 group-hover:opacity-40 transition-opacity" data-alt="A futuristic dashboard interface displayed on a sleek desktop monitor, showing data visualizations, grids, and worker profiles. Dark mode aesthetic with neon green and cyan accents highlighting data points, reflecting a construction worker management system web application."></div>
+<span class="material-symbols-outlined text-display-lg text-primary/50 group-hover:scale-110 transition-transform duration-500 relative z-10">construction</span>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2 group-hover:text-primary transition-colors">Construction Workers System</h3>
+<p class="font-body-md text-body-md text-text-secondary mb-6 flex-grow">
+                            A comprehensive web application designed to manage labor logistics, track attendance, and handle payroll calculations for construction sites.
+                        </p>
+<div class="flex justify-between items-center mt-auto pt-4 border-t border-outline-variant/30">
+<div class="flex gap-2">
+<span class="font-label-mono text-[12px] text-secondary">Python</span>
+<span class="font-label-mono text-[12px] text-secondary">JS</span>
+<span class="font-label-mono text-[12px] text-secondary">SQL</span>
+</div>
+<a class="text-primary hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">open_in_new</span></a>
+</div>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="glass-card rounded-xl overflow-hidden group flex flex-col h-full">
+<div class="h-48 bg-surface-container flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-[url('placeholder')] bg-cover bg-center opacity-20 group-hover:opacity-40 transition-opacity" data-alt="An abstract representation of traffic lights and road networks constructed from glowing digital lines and nodes on a dark background. The scene suggests a traffic rule tracking application running on mobile, utilizing red, amber, and green neon accents."></div>
+<span class="material-symbols-outlined text-display-lg text-primary/50 group-hover:scale-110 transition-transform duration-500 relative z-10">traffic</span>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2 group-hover:text-primary transition-colors">Traffic Rule Activity (Android)</h3>
+<p class="font-body-md text-body-md text-text-secondary mb-6 flex-grow">
+                            An educational and tracking application aimed at promoting road safety awareness and monitoring basic traffic rule adherence.
+                        </p>
+<div class="flex justify-between items-center mt-auto pt-4 border-t border-outline-variant/30">
+<div class="flex gap-2">
+<span class="font-label-mono text-[12px] text-secondary">Java</span>
+<span class="font-label-mono text-[12px] text-secondary">SQLite</span>
+</div>
+<a class="text-primary hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">open_in_new</span></a>
+</div>
+</div>
+</div>
+<!-- Project 4 -->
+<div class="glass-card rounded-xl overflow-hidden group flex flex-col h-full">
+<div class="h-48 bg-surface-container flex items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-[url('placeholder')] bg-cover bg-center opacity-20 group-hover:opacity-40 transition-opacity" data-alt="A visual metaphor for digital connection and networking, showing glowing nodes interconnecting over a dark surface. The aesthetic is cyber-centric with purple and blue energy lines representing data flow, fitting for an application named 'Karmik Connect'."></div>
+<span class="material-symbols-outlined text-display-lg text-primary/50 group-hover:scale-110 transition-transform duration-500 relative z-10">hub</span>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<h3 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-2 group-hover:text-primary transition-colors">Karmik Connect</h3>
+<p class="font-body-md text-body-md text-text-secondary mb-6 flex-grow">
+                            A networking platform designed to bridge the gap between skilled blue-collar workers and potential local employers needing immediate assistance.
+                        </p>
+<div class="flex justify-between items-center mt-auto pt-4 border-t border-outline-variant/30">
+<div class="flex gap-2">
+<span class="font-label-mono text-[12px] text-secondary">Web Stack</span>
+<span class="font-label-mono text-[12px] text-secondary">Backend APIs</span>
+</div>
+<a class="text-primary hover:text-secondary transition-colors" href="#"><span class="material-symbols-outlined">open_in_new</span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Education & Languages -->
+<section class="py-section-gap relative">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<!-- Education -->
+<div>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-8 h-px bg-primary"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">Education</h2>
+</div>
+<div class="space-y-6">
+<div class="glass-card p-5 rounded-lg border-l-4 border-l-primary flex flex-col">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface">AJIET Mangaluru</h4>
+<p class="font-body-md text-body-md text-text-secondary mt-1">Bachelor of Engineering</p>
+<span class="font-label-mono text-label-mono text-primary/70 mt-2">Graduated</span>
+</div>
+<div class="glass-card p-5 rounded-lg border-l-4 border-l-secondary-container flex flex-col opacity-80">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface">Vidyadayinee PU College, Surathkal</h4>
+<p class="font-body-md text-body-md text-text-secondary mt-1">Pre-University Course (PUC)</p>
+</div>
+<div class="glass-card p-5 rounded-lg border-l-4 border-l-surface-variant flex flex-col opacity-60">
+<h4 class="font-body-lg text-body-lg font-semibold text-on-surface">KREC English Medium High School</h4>
+<p class="font-body-md text-body-md text-text-secondary mt-1">SSLC</p>
+</div>
+</div>
+</div>
+<!-- Languages -->
+<div>
+<div class="flex items-center gap-4 mb-8">
+<span class="w-8 h-px bg-secondary"></span>
+<h2 class="font-headline-md text-headline-md text-text-primary">Languages</h2>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="glass-card p-4 rounded-xl flex items-center justify-center gap-3">
+<span class="font-body-lg text-body-lg text-on-surface font-medium">English</span>
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+</div>
+<div class="glass-card p-4 rounded-xl flex items-center justify-center gap-3">
+<span class="font-body-lg text-body-lg text-on-surface font-medium">Hindi</span>
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+</div>
+<div class="glass-card p-4 rounded-xl flex items-center justify-center gap-3">
+<span class="font-body-lg text-body-lg text-on-surface font-medium">Kannada</span>
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+</div>
+<div class="glass-card p-4 rounded-xl flex items-center justify-center gap-3">
+<span class="font-body-lg text-body-lg text-on-surface font-medium">Tulu</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap relative bg-surface-container-lowest" id="contact">
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom,rgba(87,27,193,0.1)_0%,rgba(14,14,19,0)_50%)] pointer-events-none"></div>
+<div class="max-w-container-max mx-auto px-gutter relative z-10">
+<div class="text-center mb-16">
+<h2 class="font-display-lg text-display-lg text-text-primary mb-4">Initialize Connection</h2>
+<p class="font-body-lg text-body-lg text-text-secondary max-w-2xl mx-auto">
+                    Interested in collaborating or have a role that fits my stack? Send a signal. I usually respond within a few compilation cycles.
+                </p>
+</div>
+<div class="max-w-3xl mx-auto glass-card p-8 md:p-12 rounded-2xl relative overflow-hidden">
+<!-- Decorative elements -->
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-50"></div>
+<div class="absolute -right-16 -top-16 text-surface-container-high opacity-20">
+<span class="material-symbols-outlined text-[200px]">terminal</span>
+</div>
+<form class="flex flex-col gap-6 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-mono text-label-mono text-primary">NAME</label>
+<input class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all" placeholder="Enter your name" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-mono text-label-mono text-primary">EMAIL</label>
+<input class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all" placeholder="Enter your email" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-mono text-label-mono text-primary">MESSAGE</label>
+<textarea class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all font-code-block" placeholder="System.out.println('Hello Swasthik...');" rows="4"></textarea>
+</div>
+<button class="glow-btn mt-4 py-4 rounded-lg font-label-mono text-label-mono text-on-primary-container font-bold tracking-widest flex items-center justify-center gap-2" type="button">
+                        EXECUTE_SEND
+                        <span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer (from JSON blueprint) -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-12 border-t border-outline-variant transition-opacity duration-300">
+<div class="flex flex-col md:flex-row justify-between items-center px-gutter max-w-container-max mx-auto gap-8">
+<div class="font-headline-md text-headline-md text-primary">
+                SWASTHIK.DEV
+            </div>
+<div class="flex gap-6">
+<a class="font-label-mono text-label-mono text-text-secondary hover:text-primary hover:glow-sm transition-all duration-300" href="#">GitHub</a>
+<a class="font-label-mono text-label-mono text-text-secondary hover:text-primary hover:glow-sm transition-all duration-300" href="#">LinkedIn</a>
+<a class="font-label-mono text-label-mono text-text-secondary hover:text-primary hover:glow-sm transition-all duration-300" href="#">Twitter</a>
+<a class="font-label-mono text-label-mono text-text-secondary hover:text-primary hover:glow-sm transition-all duration-300" href="#">Source</a>
+</div>
+<div class="font-label-mono text-label-mono text-secondary dark:text-secondary opacity-70">
+                © 2024 SWASTHIK ACHAR • BUILT WITH PRECISION
+            </div>
+</div>
+</footer>
+</body></html>
