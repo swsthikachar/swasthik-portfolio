@@ -753,22 +753,23 @@ void main() {
 <div class="absolute -right-16 -top-16 text-surface-container-high opacity-20">
 <span class="material-symbols-outlined text-[200px]">terminal</span>
 </div>
-<form class="flex flex-col gap-6 relative z-10">
+<form action="https://api.web3forms.com/submit" method="POST" class="flex flex-col gap-6 relative z-10">
+<input type="hidden" name="access_key" value="95b5b8e1-eba2-435c-a4af-79b99802aae9">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 <div class="flex flex-col gap-2">
 <label class="font-label-mono text-label-mono text-primary">NAME</label>
-<input class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all" placeholder="Enter your name" type="text"/>
+<input class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all" placeholder="Enter your name" type="text" name="name" required/>
 </div>
 <div class="flex flex-col gap-2">
 <label class="font-label-mono text-label-mono text-primary">EMAIL</label>
-<input class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all" placeholder="Enter your email" type="email"/>
+<input class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all" placeholder="Enter your email" type="email" name="email" required/>
 </div>
 </div>
 <div class="flex flex-col gap-2">
 <label class="font-label-mono text-label-mono text-primary">MESSAGE</label>
-<textarea class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all font-code-block" placeholder="System.out.println('Hello Swasthik...');" rows="4"></textarea>
+<textarea class="bg-surface-dim border border-outline-variant rounded-lg p-4 font-body-md text-text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all font-code-block" placeholder="System.out.println('Hello Swasthik...');" rows="4" name="message" required></textarea>
 </div>
-<button class="glow-btn mt-4 py-4 rounded-lg font-label-mono text-label-mono text-on-primary-container font-bold tracking-widest flex items-center justify-center gap-2" type="button">
+<button class="glow-btn mt-4 py-4 rounded-lg font-label-mono text-label-mono text-on-primary-container font-bold tracking-widest flex items-center justify-center gap-2" type="submit">
                         EXECUTE_SEND
                         <span class="material-symbols-outlined text-[18px]">send</span>
 </button>
